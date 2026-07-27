@@ -1,21 +1,21 @@
-import { Kalam } from "next/font/google";
+import { Shantell_Sans } from "next/font/google";
 import "./globals.css";
 
-const kalam = Kalam({
+const shantell = Shantell_Sans({
   subsets: ["latin"],
-  weight: ["300", "400", "700"],
+  weight: ["300", "400", "500", "600", "700"],
 });
 
 export const metadata = {
-  title: "Something Special!",
-  description: "A romantic message just for you",
+  title: "Something for you!",
+  description: "I made something special for you.",
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body
-        className={`${kalam.className} antialiased select-none`}
+        className={`${shantell.className} bg-black select-none antialiased`}
       >
         {children}
       </body>
